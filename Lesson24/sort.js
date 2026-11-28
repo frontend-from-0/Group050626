@@ -1,13 +1,19 @@
 // Exercise 1:
-// Given an array of numbers, filter out the even numbers.
+// Given an array of numbers, sort it in ascending order.
 // Expected output: [1, 1, 2, 3, 3, 4, 5, 5, 5, 6, 9]
-const numbers = [3, 1, 4, 11, 5, 9, 2, 6, 5, 3, 5];
-
+const numbers = [33, 1, 4, 110, 5, 9, 2, 6, 5, 3, 5];
+const sortedNumbers = [...numbers].sort((a, b) => a -b );
+console.log(sortedNumbers);
 
 // Exercise 2: Sorting Strings
 // Sort an array of strings in alphabetical order.
 // Expected output: ["apple", "banana", "grape", "orange", "pear"]
 const fruits = ['banana', 'apple', 'pear', 'orange', 'grape'];
+
+const sortedFruits = [...fruits].sort();
+
+console.log(sortedFruits);
+
 
 
 // Exercise 3: Descending Order
@@ -22,7 +28,7 @@ const people = [
   { name: 'John', age: 30 },
   { name: 'Jane', age: 25 },
   { name: 'Gary', age: 35 },
-  { name: 'Ellen', age: 22 }
+  { name: 'Ellen', age: 22 },
 ];
 
 // Exercise 5: Complex Sorting
@@ -30,6 +36,3 @@ const people = [
 // Expected output: ["pen", "book", "paper", "pencil", "notebook"]
 
 const words = ['notebook', 'pen', 'paper', 'book', 'pencil'];
-
-
-
