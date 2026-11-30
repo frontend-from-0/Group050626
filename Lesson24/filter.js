@@ -1,12 +1,16 @@
+
 // Exercise 1:
 // Given an array of numbers, filter out the even numbers.
 const numbersExercise1 = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+
+const oddNumbers = numbersExercise1.filter(num => num % 2 === 1);
+console.log('Ex. 1', oddNumbers);
 
 
 // Exercise 2:
 // Given an array of strings, filter out the strings that contain the letter "a".
 const wordsExercise2 = [
-	'apple',
+	'Apple',
 	'banana',
 	'car',
 	'dog',
@@ -17,6 +21,9 @@ const wordsExercise2 = [
 	'island',
 	'jungle',
 ];
+
+const wordsWithoutA = wordsExercise2.filter(word => !word.toLowerCase().includes('a'));
+console.log ('EX. 2', wordsWithoutA);
 
 
 // Exercise 3:
@@ -84,6 +91,8 @@ const booksExercise9 = [
 	},
 ];
 
+const expensiveBooks = booksExercise9.filter((book) => book.price >= 10);
+console.log(`EX.3`, expensiveBooks);
 
 // Exercise 4:
 // Given an array of user objects, filter out the users who are below 25 years old.
@@ -149,7 +158,8 @@ const usersExercise4 = [
 		email: 'sophia@example.com',
 	},
 ];
-
+const usersAbove25 = usersExercise4.filter(user => user.age >= 25);
+console.log(`Ex.4`, usersAbove25);
 
 // Exercise 5:
 // Given an array of sentences, filter out the sentences that have more than 10 words.

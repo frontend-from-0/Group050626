@@ -1,3 +1,4 @@
+
 /* array.reduce(callback(accumulator, currentValue, currentIndex, array), initialValue);
   
 - callback: A function that is executed on each element of the array. It takes four arguments:
@@ -14,10 +15,17 @@
 // Calculate the sum of all numbers in the given array.
 const numbersEx1 = [1, 2, 3, 4, 5];
 
+const result = numbersEx1.reduce((accumulator, currentValue, currentIndex, array) => {
+  console.log('Acc', accumulator, 'currentValue', currentValue, 'Index', currentIndex, 'array', array);
+  return accumulator + currentValue;
+}, 0);
 
+
+console.log('Ex. 1', result);
 // Exercise 2:
 // Find the maximum value in the given array. (Hint: Use -Infinity to compare values to)
 const numbersEx2 = [8, 3, 11, 6, 4];
+
 
 // Exercise 3: Explain the code
 // Count the occurrences of each element in the given array and return an object with the counts.
@@ -31,6 +39,7 @@ const elementCounts = elements.reduce((accumulator, currentValue) => {
   }
   return accumulator;
 }, {});
+// {} => {a : 1} => {a : 1, b: 1} => {a : 2, b: 1} => {a : 2, b: 1, c: 1} => {a : 2, b: 2, c: 1} => {a : 3, b: 2, c: 1}
 
 console.log(elementCounts); // Output: { a: 3, b: 2, c: 1 }
 
