@@ -7,31 +7,29 @@
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <main>
+    <main class="app">
       <h1>Restaurant orders</h1>
 
-      <form id="order-form">
-        <div>
+      <form id="order-form" class="order-form">
+        <div class="field">
           <label for="name-input">Name</label>
-          <input type="text" id="name-input" />
+          <input type="text" id="name-input" autocomplete="name" />
         </div>
-        <div>
+        <div class="field">
           <label for="order-input">Order</label>
           <input type="text" id="order-input" />
         </div>
         <button type="submit">Create order</button>
       </form>
 
-      <section>
-        <div>
-          <span>Total orders: <span id="total-orders">0</span></span>
-          <span>Active orders: <span id="active-orders">0</span></span>
-          <span>Served orders: <span id="served-orders">0</span></span>
-        </div>
+      <section class="stats" aria-label="Order counts">
+        <span class="stat">Total orders: <span id="total-orders">0</span></span>
+        <span class="stat">Active orders: <span id="active-orders">0</span></span>
+        <span class="stat">Served orders: <span id="served-orders">0</span></span>
       </section>
 
-      <section>
-        <h2>Orders</h2>
+      <section class="orders" aria-labelledby="orders-heading">
+        <h2 id="orders-heading">Orders</h2>
         <ul id="orders-list"></ul>
       </section>
     </main>
